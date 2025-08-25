@@ -1,2 +1,2 @@
 # DELTA1
-This is first delta repository
+This is first delta repository.
